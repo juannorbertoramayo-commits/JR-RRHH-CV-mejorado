@@ -247,6 +247,31 @@
             background: #ffffff;
         }
 
+        .company-logo img, .edu-logo img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+
+        .software-logos {
+            display: flex;
+            align-items: center;
+            gap: 0.45rem;
+            margin-top: 0.65rem;
+            flex-wrap: wrap;
+        }
+
+        .software-logos img {
+            height: 30px;
+            max-width: 55px;
+            width: auto;
+            object-fit: contain;
+            background: #ffffff;
+            border: 1px solid #e2eaf6;
+            border-radius: 6px;
+            padding: 3px;
+        }
+
         .exp-header .company-text { display: flex; flex-direction: column; }
         .exp-header .company-text h3 { font-size: 1.05rem; font-weight: 600; color: #0a2647; line-height: 1.2; }
         .exp-header .company-text .company-name { color: #1a4b8c; font-weight: 500; font-size: 0.9rem; }
@@ -644,7 +669,7 @@
             <div class="exp-item">
                 <div class="exp-header">
                     <div class="exp-header-left">
-                        <div class="company-logo" aria-label="SINERCOM SRL" style="display:flex; align-items:center; justify-content:center; background:#dce7f5; color:#1a4b8c; font-weight:700;">S</div>
+                        <div class="company-logo" aria-label="SINERCOM SRL"><img src="https://drive.google.com/thumbnail?id=1INNX7bhtvMLoln5qbWO_8QCblsd5vayE&amp;sz=w200" alt="SINERCOM" /></div>
                         <div class="company-text">
                             <h3>Gestión de Personal</h3>
                             <span class="company-name">SINERCOM SRL · Santa Fe</span>
@@ -670,7 +695,7 @@
             <div class="exp-item">
                 <div class="exp-header">
                     <div class="exp-header-left">
-                        <div class="company-logo" aria-label="Bauza Ingeniería" style="display:flex; align-items:center; justify-content:center; background:#dce7f5; color:#1a4b8c; font-weight:700;">B</div>
+                        <div class="company-logo" aria-label="Bauza Ingeniería"><img src="https://drive.google.com/thumbnail?id=1R6XxrE28jKxXA94EVQ8WayZ1w4AvgEyJ&amp;sz=w200" alt="Bauza Ingeniería" /></div>
                         <div class="company-text">
                             <h3>Administrativo de Recursos Humanos</h3>
                             <span class="company-name">Bauza Ingeniería · Laguna Paiva</span>
@@ -692,7 +717,7 @@
             <div class="exp-item">
                 <div class="exp-header">
                     <div class="exp-header-left">
-                        <div class="company-logo" aria-label="Metalúrgica Biassoni" style="display:flex; align-items:center; justify-content:center; background:#dce7f5; color:#1a4b8c; font-weight:700;">M</div>
+                        <div class="company-logo" aria-label="Metalúrgica Biassoni"><img src="https://drive.google.com/thumbnail?id=1h34OrPwVftDMbRYenevmocv3xvFvcbq7&amp;sz=w200" alt="Metalúrgica Biassoni" /></div>
                         <div class="company-text">
                             <h3>Responsable de Recursos Humanos</h3>
                             <span class="company-name">Metalúrgica Biassoni e Hijos SAICA · Esperanza</span>
@@ -715,7 +740,7 @@
             <div class="exp-item">
                 <div class="exp-header">
                     <div class="exp-header-left">
-                        <div class="company-logo" aria-label="Frigorífico Don Alejandro" style="display:flex; align-items:center; justify-content:center; background:#dce7f5; color:#1a4b8c; font-weight:700;">F</div>
+                        <div class="company-logo" aria-label="Frigorífico Don Alejandro"><img src="https://drive.google.com/thumbnail?id=1EmchnMfTA8igzONxjt1_Pj2a8ElQDrCj&amp;sz=w200" alt="Frigorífico Don Alejandro" /></div>
                         <div class="company-text">
                             <h3>Jefe de Recursos Humanos</h3>
                             <span class="company-name">Frigorífico Don Alejandro · Monte Vera</span>
@@ -765,6 +790,12 @@
                     <i class="fas fa-calculator"></i>
                     <span class="name">Liquidación de sueldos</span>
                     <div class="desc">VISMA · Presea · Finnegans · Tango Gestión · GeoVictoria · Holistor</div>
+                    <div class="software-logos" aria-label="Herramientas de liquidación de sueldos">
+                        <img src="https://drive.google.com/thumbnail?id=1vRpJnePQokD1mgu5H3_xZz5On7AFHVKg&amp;sz=w200" alt="VISMA" />
+                        <img src="https://drive.google.com/thumbnail?id=1uE0_uGFAUSGE3v_huQDxbe-Pd79jFAsD&amp;sz=w200" alt="Presea" />
+                        <img src="https://drive.google.com/thumbnail?id=1Iay2Lt0DyGXa0-EMlnzJxFR-0KhMEZPu&amp;sz=w200" alt="Finnegans" />
+                        <img src="https://drive.google.com/thumbnail?id=1IOf3qsCw8EPihPVlwhkKXHgw0DeS-oVR&amp;sz=w200" alt="GeoVictoria" />
+                    </div>
                 </div>
                 <div class="skill-card">
                     <i class="fas fa-table"></i>
@@ -775,6 +806,9 @@
                     <i class="fas fa-chart-pie"></i>
                     <span class="name">Análisis y gestión</span>
                     <div class="desc">Power BI · Dynamics · Looker Studio · DataWarehouse · Hasana</div>
+                    <div class="software-logos" aria-label="Herramientas de análisis">
+                        <img src="https://drive.google.com/thumbnail?id=1WBBctx6B66dPi_RjFAtbnHwqffxHE_8e&amp;sz=w200" alt="Power BI" />
+                    </div>
                 </div>
                 <div class="skill-card">
                     <i class="fas fa-file-signature"></i>
@@ -799,7 +833,7 @@
 
             <div class="edu-item">
                 <div class="edu-left">
-                    <div class="edu-logo" style="display:flex; align-items:center; justify-content:center; background:#dce7f5; color:#1a4b8c; font-weight:700; border-radius:8px;">UTN</div>
+                    <div class="edu-logo" aria-label="UTN"><img src="https://drive.google.com/thumbnail?id=1bkrQjzE-WixW_wpY9jWQ2tjz861Me1sQ&amp;sz=w200" alt="UTN" /></div>
                     <div>
                         <span class="edu-title">Neurociencias y Neurocoaching</span>
                         <span class="edu-inst"> · UTN · Buenos Aires</span>
@@ -810,7 +844,7 @@
 
             <div class="edu-item">
                 <div class="edu-left">
-                    <div class="edu-logo" aria-label="Zarpar" style="display:flex; align-items:center; justify-content:center; background:#dce7f5; color:#1a4b8c; font-weight:700;">Z</div>
+                    <div class="edu-logo" aria-label="Zarpar"><img src="https://drive.google.com/thumbnail?id=19raIttsv_mFEMbelJ27I-GzYF8AZ4ey-&amp;sz=w200" alt="Zarpar" /></div>
                     <div>
                         <span class="edu-title">Coaching Ontológico</span>
                         <span class="edu-inst"> · Zarpar · Buenos Aires</span>
@@ -821,7 +855,7 @@
 
             <div class="edu-item">
                 <div class="edu-left">
-                    <div class="edu-logo" aria-label="CAME" style="display:flex; align-items:center; justify-content:center; background:#dce7f5; color:#1a4b8c; font-weight:700;">C</div>
+                    <div class="edu-logo" aria-label="CAME"><img src="https://drive.google.com/thumbnail?id=1vB_Bz9wmDsw4krbWGucg-PIs-4gK8PLO&amp;sz=w200" alt="CAME" /></div>
                     <div>
                         <span class="edu-title">Analista en Recursos Humanos</span>
                         <span class="edu-inst"> · C.A.M.E. · Santa Fe</span>
@@ -832,7 +866,7 @@
 
             <div class="edu-item">
                 <div class="edu-left">
-                    <div class="edu-logo" aria-label="IES" style="display:flex; align-items:center; justify-content:center; background:#dce7f5; color:#1a4b8c; font-weight:700;">I</div>
+                    <div class="edu-logo" aria-label="IES"><img src="https://drive.google.com/thumbnail?id=1zreuFNIMuDxec4uaJOV6U1EryO4wAW1Z&amp;sz=w200" alt="IES" /></div>
                     <div>
                         <span class="edu-title">Analista en Comunicación</span>
                         <span class="edu-inst"> · I.E.S. · Santa Fe</span>
