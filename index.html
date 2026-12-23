@@ -3,11 +3,10 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portfolio profesional de Juan Norberto Ramayo, Responsable de Recursos Humanos especializado en liquidación de haberes, relaciones laborales, auditorías ISO y gestión de personas." />
+    <meta name="theme-color" content="#123a66" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><rect width=%2264%22 height=%2264%22 rx=%2212%22 fill=%22%23123a66%22/><text x=%2232%22 y=%2242%22 text-anchor=%22middle%22 font-family=%22Arial%22 font-size=%2228%22 font-weight=%22700%22 fill=%22white%22>JR</text></svg>" />
     <title>Juan Ramayo · CV Portfolio RRHH</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
 
@@ -394,6 +393,157 @@
             .exp-header .company-text .company-name { font-size: 0.8rem; }
             .company-logo, .edu-logo { height: 32px; width: 32px; min-width: 32px; max-width: 32px; padding: 3px; }
         }
+
+        /* Professional presentation overrides */
+        body {
+            background:
+                radial-gradient(circle at 12% 8%, rgba(26, 75, 140, 0.10), transparent 22rem),
+                linear-gradient(135deg, #edf3fa 0%, #f7f9fc 100%);
+            padding: 2.5rem 1rem;
+        }
+        .container {
+            max-width: 1120px;
+            border: 1px solid #dde7f3;
+            border-top: 6px solid #123a66;
+            border-radius: 22px;
+            box-shadow: 0 30px 70px rgba(15, 40, 78, 0.14);
+            padding: 2.75rem;
+        }
+        .header {
+            background: linear-gradient(135deg, #f7faff 0%, #ffffff 70%);
+            border: 1px solid #dbe6f3;
+            border-bottom: 3px solid #dbe6f3;
+            border-radius: 18px;
+            padding: 1.35rem 1.5rem;
+        }
+        .header-left h1 {
+            font-size: clamp(2rem, 4vw, 2.65rem);
+            color: #123a66;
+        }
+        .title-badge {
+            background: #123a66;
+            color: #fff;
+            border: 0;
+        }
+        .tagline { max-width: 590px; }
+        .profile-photo-placeholder {
+            width: 108px;
+            height: 108px;
+            border-radius: 24px;
+            border: 3px solid #123a66;
+            background: linear-gradient(145deg, #dceaf7, #a8c3e1);
+            box-shadow: 0 12px 24px rgba(18, 58, 102, 0.18);
+            font-size: 2.1rem;
+        }
+        .contact-info {
+            min-width: 220px;
+            border: 1px solid #ceddec;
+        }
+        .tags-row {
+            margin: 0.8rem 0 1.25rem;
+            gap: 0.5rem;
+        }
+        .tags-row span {
+            background: #edf4fb;
+            border-color: #cadbec;
+            font-size: 0.72rem;
+        }
+        .pitch-box {
+            background: linear-gradient(135deg, #edf4fb, #f8fbff);
+            border: 1px solid #ceddec;
+            border-left: 6px solid #123a66;
+            padding: 1.1rem 1.5rem;
+        }
+        .metrics {
+            background: #123a66;
+            border: 0;
+            padding: 1rem 1.8rem;
+        }
+        .metric .num { color: #fff; }
+        .metric .label { color: #d8e7f5; }
+        .tabs-nav {
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            background: rgba(255, 255, 255, 0.96);
+            border-bottom: 2px solid #d9e5f2;
+            backdrop-filter: blur(10px);
+        }
+        .tabs-nav .tab-btn {
+            border-radius: 12px 12px 0 0;
+            padding: 0.75rem 1.25rem;
+        }
+        .exp-item {
+            border: 1px solid #dfe8f2;
+            border-left: 5px solid #123a66;
+            border-radius: 14px;
+            padding: 1.15rem 1.35rem;
+        }
+        .exp-item:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 24px rgba(18, 58, 102, 0.08);
+        }
+        .exp-body li {
+            margin-bottom: 0.32rem;
+            line-height: 1.55;
+        }
+        .exp-body li i,
+        .fas,
+        .fab {
+            display: inline-block;
+        }
+        .company-logo,
+        .edu-logo {
+            border-radius: 10px;
+        }
+        .skills-grid {
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+        .skill-card {
+            min-height: 112px;
+        }
+        .actions {
+            border-top: 1px solid #d9e5f2;
+        }
+        .actions .btn {
+            min-height: 42px;
+            padding: 0.65rem 1.35rem;
+        }
+        @media (max-width: 900px) {
+            .skills-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        }
+        @media (max-width: 700px) {
+            body { padding: 0; }
+            .container {
+                border-radius: 0;
+                border-left: 0;
+                border-right: 0;
+                box-shadow: none;
+                padding: 1.1rem;
+            }
+            .header { align-items: center; text-align: center; }
+            .header-left { flex: 1 1 100%; }
+            .header-right { width: 100%; flex-direction: column-reverse; }
+            .profile-photo-placeholder { width: 92px; height: 92px; }
+            .contact-info { width: 100%; min-width: 0; text-align: left; }
+            .tags-row { justify-content: center; }
+            .metrics { flex-direction: row; gap: 0.6rem; }
+            .metric { flex: 1 1 40%; }
+            .tabs-nav { margin-left: -1.1rem; margin-right: -1.1rem; padding: 0 0.35rem; }
+            .tabs-nav .tab-btn { min-width: 0; }
+            .skills-grid { grid-template-columns: 1fr; }
+        }
+        @media (max-width: 480px) {
+            .tabs-nav .tab-btn span { display: inline; }
+            .tabs-nav .tab-btn { font-size: 0.58rem; padding: 0.55rem 0.25rem; }
+        }
+        @media print {
+            body { background: #fff; padding: 0; }
+            .container { max-width: none; border: 0; box-shadow: none; padding: 0; }
+            .tabs-nav, .actions { display: none; }
+            .tab-content { display: block !important; break-before: page; }
+            .exp-item { break-inside: avoid; box-shadow: none; }
+        }
     </style>
 </head>
 <body>
@@ -412,13 +562,7 @@
         </div>
 
         <div class="header-right">
-            <img
-                src="https://i.ibb.co/MxnVf3tx/perfil.jpg"
-                alt="Juan Norberto Ramayo"
-                class="profile-photo"
-                id="profilePhoto"
-                onerror="this.style.display='none'; this.outerHTML = '<div class=\'profile-photo-placeholder\'>JR</div>';"
-            />
+            <div class="profile-photo-placeholder" aria-label="Juan Norberto Ramayo">JR</div>
 
             <div class="contact-info">
                 <p><i class="fas fa-envelope"></i> jcnramayo@gmail.com</p>
@@ -500,7 +644,7 @@
             <div class="exp-item">
                 <div class="exp-header">
                     <div class="exp-header-left">
-                        <img src="https://i.ibb.co/dsw8zvvj/sinercome-logo.png" alt="SINERCOM SRL · Santa Fe" class="company-logo" onerror="this.onerror=null; this.outerHTML='<div class=\'company-logo\' style=\'display:flex; align-items:center; justify-content:center; background:#dce7f5; color:#1a4b8c; font-weight:700;\'>S</div>'" />
+                        <div class="company-logo" aria-label="SINERCOM SRL" style="display:flex; align-items:center; justify-content:center; background:#dce7f5; color:#1a4b8c; font-weight:700;">S</div>
                         <div class="company-text">
                             <h3>Gestión de Personal</h3>
                             <span class="company-name">SINERCOM SRL · Santa Fe</span>
@@ -526,7 +670,7 @@
             <div class="exp-item">
                 <div class="exp-header">
                     <div class="exp-header-left">
-                        <img src="https://drive.google.com/thumbnail?id=1R6XxrE28jKxXA94EVQ8WayZ1w4AvgEyJ&sz=w200" alt="Bauza Ingeniería" class="company-logo" onerror="this.style.display='none';" />
+                        <div class="company-logo" aria-label="Bauza Ingeniería" style="display:flex; align-items:center; justify-content:center; background:#dce7f5; color:#1a4b8c; font-weight:700;">B</div>
                         <div class="company-text">
                             <h3>Administrativo de Recursos Humanos</h3>
                             <span class="company-name">Bauza Ingeniería · Laguna Paiva</span>
@@ -548,7 +692,7 @@
             <div class="exp-item">
                 <div class="exp-header">
                     <div class="exp-header-left">
-                        <img src="https://drive.google.com/thumbnail?id=1h34OrPwVftDMbRYenevmocv3xvFvcbq7&sz=w200" alt="Metalúrgica Biassoni" class="company-logo" onerror="this.style.display='none';" />
+                        <div class="company-logo" aria-label="Metalúrgica Biassoni" style="display:flex; align-items:center; justify-content:center; background:#dce7f5; color:#1a4b8c; font-weight:700;">M</div>
                         <div class="company-text">
                             <h3>Responsable de Recursos Humanos</h3>
                             <span class="company-name">Metalúrgica Biassoni e Hijos SAICA · Esperanza</span>
@@ -571,7 +715,7 @@
             <div class="exp-item">
                 <div class="exp-header">
                     <div class="exp-header-left">
-                        <img src="https://drive.google.com/thumbnail?id=1EmchnMfTA8igzONxjt1_Pj2a8ElQDrCj&sz=w200" alt="Frigorífico Don Alejandro" class="company-logo" onerror="this.style.display='none';" />
+                        <div class="company-logo" aria-label="Frigorífico Don Alejandro" style="display:flex; align-items:center; justify-content:center; background:#dce7f5; color:#1a4b8c; font-weight:700;">F</div>
                         <div class="company-text">
                             <h3>Jefe de Recursos Humanos</h3>
                             <span class="company-name">Frigorífico Don Alejandro · Monte Vera</span>
@@ -595,7 +739,7 @@
             <div class="exp-item">
                 <div class="exp-header">
                     <div class="exp-header-left">
-                        <img src="https://drive.google.com/thumbnail?id=1gO8_tLXAdDe3LxTBmqIejNdbSRH4zp8s&sz=w200" alt="Siderúrgica Laguna Paiva" class="company-logo" onerror="this.style.display='none';" />
+                        <div class="company-logo" aria-label="Siderúrgica Laguna Paiva" style="display:flex; align-items:center; justify-content:center; background:#dce7f5; color:#1a4b8c; font-weight:700;">S</div>
                         <div class="company-text">
                             <h3>Responsable de Recursos Humanos</h3>
                             <span class="company-name">Siderúrgica &amp; Electromecánica · Laguna Paiva</span>
@@ -666,7 +810,7 @@
 
             <div class="edu-item">
                 <div class="edu-left">
-                    <img src="https://drive.google.com/thumbnail?id=19raIttsv_mFEMbelJ27I-GzYF8AZ4ey-&sz=w200" alt="ZARPAR" class="edu-logo" onerror="this.style.display='none';" />
+                    <div class="edu-logo" aria-label="Zarpar" style="display:flex; align-items:center; justify-content:center; background:#dce7f5; color:#1a4b8c; font-weight:700;">Z</div>
                     <div>
                         <span class="edu-title">Coaching Ontológico</span>
                         <span class="edu-inst"> · Zarpar · Buenos Aires</span>
@@ -677,7 +821,7 @@
 
             <div class="edu-item">
                 <div class="edu-left">
-                    <img src="https://drive.google.com/thumbnail?id=1vB_Bz9wmDsw4krbWGucg-PIs-4gK8PLO&sz=w200" alt="CAME" class="edu-logo" onerror="this.style.display='none';" />
+                    <div class="edu-logo" aria-label="CAME" style="display:flex; align-items:center; justify-content:center; background:#dce7f5; color:#1a4b8c; font-weight:700;">C</div>
                     <div>
                         <span class="edu-title">Analista en Recursos Humanos</span>
                         <span class="edu-inst"> · C.A.M.E. · Santa Fe</span>
@@ -688,7 +832,7 @@
 
             <div class="edu-item">
                 <div class="edu-left">
-                    <img src="https://drive.google.com/thumbnail?id=18PxfT44sYOf0gzrCuG1NXM58eBu-xSzj&sz=w200" alt="IES" class="edu-logo" onerror="this.style.display='none';" />
+                    <div class="edu-logo" aria-label="IES" style="display:flex; align-items:center; justify-content:center; background:#dce7f5; color:#1a4b8c; font-weight:700;">I</div>
                     <div>
                         <span class="edu-title">Analista en Comunicación</span>
                         <span class="edu-inst"> · I.E.S. · Santa Fe</span>
@@ -760,15 +904,37 @@
         const tabs = document.querySelectorAll('.tab-btn');
         const contents = document.querySelectorAll('.tab-content');
 
-        tabs.forEach(tab => {
-            tab.addEventListener('click', function() {
+        function activateTab(tab, updateHash) {
                 tabs.forEach(t => t.classList.remove('active'));
-                this.classList.add('active');
+                tabs.forEach(t => t.setAttribute('aria-selected', 'false'));
+                tab.classList.add('active');
+                tab.setAttribute('aria-selected', 'true');
                 contents.forEach(c => c.classList.remove('active'));
-                const target = document.getElementById(this.dataset.tab);
+                const target = document.getElementById(tab.dataset.tab);
                 if (target) target.classList.add('active');
+                if (updateHash) history.replaceState(null, '', '#' + tab.dataset.tab);
+        }
+
+        tabs.forEach((tab, index) => {
+            tab.setAttribute('role', 'tab');
+            tab.setAttribute('aria-selected', tab.classList.contains('active') ? 'true' : 'false');
+            tab.setAttribute('tabindex', tab.classList.contains('active') ? '0' : '-1');
+            tab.addEventListener('click', function() { activateTab(this, true); });
+            tab.addEventListener('keydown', function(event) {
+                if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return;
+                event.preventDefault();
+                let next = index;
+                if (event.key === 'ArrowLeft') next = (index - 1 + tabs.length) % tabs.length;
+                if (event.key === 'ArrowRight') next = (index + 1) % tabs.length;
+                if (event.key === 'Home') next = 0;
+                if (event.key === 'End') next = tabs.length - 1;
+                tabs[next].focus();
+                activateTab(tabs[next], true);
             });
         });
+
+        const hashTab = [...tabs].find(tab => '#' + tab.dataset.tab === location.hash);
+        if (hashTab) activateTab(hashTab, false);
     });
 </script>
 
